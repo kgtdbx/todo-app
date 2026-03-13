@@ -62,12 +62,16 @@ todo_app/
 │   │   ├── TaskList.tsx       # Renders filtered list of TaskItems
 │   │   └── FilterBar.tsx      # All / Active / Completed buttons
 │   ├── context/
-│   │   └── TaskContext.tsx    # React Context + reducer for state
+│   │   ├── TaskContext.tsx    # React Context + reducer for state
+│   │   └── TaskContext.test.ts # Reducer unit tests
 │   ├── hooks/
 │   │   └── useLocalStorage.ts # Hook to sync state with localStorage
+│   ├── test/
+│   │   └── setup.ts           # Test setup (jsdom environment)
 │   ├── types/
 │   │   └── index.ts           # Shared TypeScript interfaces
 │   ├── App.tsx                # Root layout
+│   ├── App.test.tsx           # App component tests
 │   ├── main.tsx               # Entry point
 │   └── index.css              # Tailwind directives + global styles
 ├── index.html
@@ -83,36 +87,36 @@ todo_app/
 
 ### Phase 1 - Project Setup
 
-- [ ] Initialize Vite + React + TypeScript project
-- [ ] Install and configure Tailwind CSS
-- [ ] Set up project structure (folders and placeholder files)
+- [x] Initialize Vite + React + TypeScript project
+- [x] Install and configure Tailwind CSS
+- [x] Set up project structure (folders and placeholder files)
 
 ### Phase 2 - Data Layer
 
-- [ ] Define TypeScript types (`Task`, `FilterStatus`)
-- [ ] Implement `useLocalStorage` hook
-- [ ] Build `TaskContext` with reducer (add, toggle, edit, delete actions)
+- [x] Define TypeScript types (`Task`, `FilterStatus`)
+- [x] Implement `useLocalStorage` hook
+- [x] Build `TaskContext` with reducer (add, toggle, edit, delete actions)
 
 ### Phase 3 - UI Components
 
-- [ ] Build `AddTask` component (input + submit button)
-- [ ] Build `TaskItem` component (checkbox, label, edit/delete buttons)
-- [ ] Build `TaskList` component (maps over filtered tasks)
-- [ ] Build `FilterBar` component (All / Active / Completed)
+- [x] Build `AddTask` component (input + submit button)
+- [x] Build `TaskItem` component (checkbox, label, edit/delete buttons)
+- [x] Build `TaskList` component (maps over filtered tasks)
+- [x] Build `FilterBar` component (All / Active / Completed)
 
 ### Phase 4 - Integration & Styling
 
-- [ ] Wire components together in `App.tsx`
-- [ ] Apply Tailwind styling for a clean, modern look
-- [ ] Add responsive layout (mobile-friendly)
-- [ ] Add transitions and micro-interactions
+- [x] Wire components together in `App.tsx`
+- [x] Apply Tailwind styling for a clean, modern look
+- [x] Add responsive layout (mobile-friendly)
+- [x] Add transitions and micro-interactions
 
 ### Phase 5 - Polish & Testing
 
-- [ ] Handle edge cases (empty states, long text, duplicates)
-- [ ] Add keyboard accessibility (Enter to submit, focus management)
-- [ ] Write unit tests for the reducer and components
-- [ ] Final review and cleanup
+- [x] Handle edge cases (empty states, long text, duplicates)
+- [x] Add keyboard accessibility (Enter to submit, focus management)
+- [x] Write unit tests for the reducer and components
+- [x] Final review and cleanup
 
 ## UI Wireframe (Text)
 

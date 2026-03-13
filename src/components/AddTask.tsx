@@ -54,7 +54,7 @@ export function AddTask() {
           }}
         />
         <button
-          className="rounded-2xl bg-sky-600 px-5 py-3 font-medium text-white transition hover:bg-sky-700 focus:outline-none focus:ring-4 focus:ring-sky-200"
+          className="rounded-2xl bg-[#62748e] px-5 py-3 font-medium text-white transition hover:bg-[#566678] focus:outline-none focus:ring-4 focus:ring-slate-200"
           type="submit"
         >
           Add
