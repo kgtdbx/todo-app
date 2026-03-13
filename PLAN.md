@@ -135,7 +135,15 @@ todo_app/
 └─────────────────────────────────────┘
 ```
 
-## Getting Started (after implementation)
+## Phase 6 - Figma Integration & Deployment
+
+- [x] Set up Figma MCP server (see `docs/figma-setup.md`)
+- [x] Push running app to Figma using `generate_figma_design` tool
+- [x] Pull design changes from Figma using `get_design_context` tool
+- [x] Update AddTask button color to match Figma design (`#62748e`)
+- [x] Publish repository to GitHub (`kgtdbx/todo-app`)
+
+## Getting Started
 
 ```bash
 npm install
